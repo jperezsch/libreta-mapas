@@ -1,6 +1,6 @@
 {
   "esquema": 1,
-  "actualizado": "2026-11-19",
+  "actualizado": "2026-12-13",
   "mapas": [
     {
       "id": "parque_rucamanque",
@@ -207,6 +207,32 @@
           "tipo": "relieve",
           "url": "https://jperezsch.github.io/libreta-mapas/elevacion-chiloe_sur-z12.pmtiles?v=202611",
           "bytes": 7554053
+        }
+      ]
+    },
+    {
+      "id": "volcan_mocho_choshuenco",
+      "capas": [],
+      "imagenes": [],
+      "nombre": "Volcán Mocho-Choshuenco",
+      "region": "Región de Los Ríos",
+      "version": "2026-12",
+      "area": [
+        -72.318817,
+        -40.065927,
+        -71.838319,
+        -39.697205
+      ],
+      "archivos": [
+        {
+          "tipo": "base",
+          "url": "https://jperezsch.github.io/libreta-mapas/mapa-volcan_mocho_choshuenco-20261213-z15.pmtiles?v=202612",
+          "bytes": 2481301
+        },
+        {
+          "tipo": "relieve",
+          "url": "https://jperezsch.github.io/libreta-mapas/elevacion-volcan_mocho_choshuenco-z12.pmtiles?v=202612",
+          "bytes": 7880741
         }
       ]
     }

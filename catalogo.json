@@ -1,6 +1,6 @@
 {
   "esquema": 1,
-  "actualizado": "2026-12-13",
+  "actualizado": "2026-12-16",
   "mapas": [
     {
       "id": "parque_rucamanque",
@@ -233,6 +233,32 @@
           "tipo": "relieve",
           "url": "https://jperezsch.github.io/libreta-mapas/elevacion-volcan_mocho_choshuenco-z12.pmtiles?v=202612",
           "bytes": 7880741
+        }
+      ]
+    },
+    {
+      "id": "cerro_pichinahuel",
+      "capas": [],
+      "imagenes": [],
+      "nombre": "Cerro Pichinahuel, Cañete",
+      "region": "Región del Biobío",
+      "version": "2026-12",
+      "area": [
+        -73.129834,
+        -37.880217,
+        -72.936338,
+        -37.727333
+      ],
+      "archivos": [
+        {
+          "tipo": "base",
+          "url": "https://jperezsch.github.io/libreta-mapas/mapa-cerro_pichinahuel-20261216-z15.pmtiles?v=202612",
+          "bytes": 1001476
+        },
+        {
+          "tipo": "relieve",
+          "url": "https://jperezsch.github.io/libreta-mapas/elevacion-cerro_pichinahuel-z12.pmtiles?v=202612",
+          "bytes": 3447957
         }
       ]
     }
